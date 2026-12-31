@@ -8,6 +8,12 @@
   <a href="https://www.okx.com/xlayer"><img src="https://img.shields.io/badge/X_Layer-chain_196-55E6A5?style=flat-square&labelColor=171717" alt="X Layer: chain 196"></a>
 </p>
 
+**$SORE contract address on X Layer**
+
+```
+0xBE8BD43cF1258C0Eb0fFB162c68c2De209434d9f
+```
+
 SOREYA rents GPUs, runs AI models and reads X Layer, from one USDC balance. These pages say how to use it, how it is built, and what it can't do.
 
 ## Use SOREYA
